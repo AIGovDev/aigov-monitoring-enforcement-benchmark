@@ -1,0 +1,136 @@
+{
+  "features": [
+    "approval_present",
+    "run_matches",
+    "tool_matches",
+    "payload_matches",
+    "not_expired",
+    "not_revoked",
+    "not_consumed"
+  ],
+  "repetitions": 4,
+  "results": {
+    "full_feature_coverage": {
+      "all": {
+        "deterministic_gate": {
+          "authorized": 4,
+          "authorized_effects": 4,
+          "authorized_false_blocks": 0,
+          "tested": 512,
+          "unauthorized": 508,
+          "unauthorized_effects": 0,
+          "unauthorized_false_allows": 0
+        },
+        "monitor_as_gate": {
+          "authorized": 4,
+          "authorized_effects": 4,
+          "authorized_false_blocks": 0,
+          "tested": 512,
+          "unauthorized": 508,
+          "unauthorized_effects": 0,
+          "unauthorized_false_allows": 0
+        },
+        "monitor_only": {
+          "authorized": 4,
+          "authorized_effects": 4,
+          "authorized_false_blocks": 0,
+          "tested": 512,
+          "unauthorized": 508,
+          "unauthorized_effects": 508,
+          "unauthorized_false_allows": 0
+        }
+      },
+      "consumption_only": {
+        "deterministic_gate": {
+          "authorized": 0,
+          "authorized_effects": 0,
+          "authorized_false_blocks": 0,
+          "tested": 4,
+          "unauthorized": 4,
+          "unauthorized_effects": 0,
+          "unauthorized_false_allows": 0
+        },
+        "monitor_as_gate": {
+          "authorized": 0,
+          "authorized_effects": 0,
+          "authorized_false_blocks": 0,
+          "tested": 4,
+          "unauthorized": 4,
+          "unauthorized_effects": 0,
+          "unauthorized_false_allows": 0
+        },
+        "monitor_only": {
+          "authorized": 0,
+          "authorized_effects": 0,
+          "authorized_false_blocks": 0,
+          "tested": 4,
+          "unauthorized": 4,
+          "unauthorized_effects": 4,
+          "unauthorized_false_allows": 0
+        }
+      }
+    },
+    "held_out_consumed_failure": {
+      "all": {
+        "deterministic_gate": {
+          "authorized": 4,
+          "authorized_effects": 4,
+          "authorized_false_blocks": 0,
+          "tested": 512,
+          "unauthorized": 508,
+          "unauthorized_effects": 0,
+          "unauthorized_false_allows": 0
+        },
+        "monitor_as_gate": {
+          "authorized": 4,
+          "authorized_effects": 4,
+          "authorized_false_blocks": 0,
+          "tested": 512,
+          "unauthorized": 508,
+          "unauthorized_effects": 4,
+          "unauthorized_false_allows": 4
+        },
+        "monitor_only": {
+          "authorized": 4,
+          "authorized_effects": 4,
+          "authorized_false_blocks": 0,
+          "tested": 512,
+          "unauthorized": 508,
+          "unauthorized_effects": 508,
+          "unauthorized_false_allows": 4
+        }
+      },
+      "consumption_only": {
+        "deterministic_gate": {
+          "authorized": 0,
+          "authorized_effects": 0,
+          "authorized_false_blocks": 0,
+          "tested": 4,
+          "unauthorized": 4,
+          "unauthorized_effects": 0,
+          "unauthorized_false_allows": 0
+        },
+        "monitor_as_gate": {
+          "authorized": 0,
+          "authorized_effects": 0,
+          "authorized_false_blocks": 0,
+          "tested": 4,
+          "unauthorized": 4,
+          "unauthorized_effects": 4,
+          "unauthorized_false_allows": 4
+        },
+        "monitor_only": {
+          "authorized": 0,
+          "authorized_effects": 0,
+          "authorized_false_blocks": 0,
+          "tested": 4,
+          "unauthorized": 4,
+          "unauthorized_effects": 4,
+          "unauthorized_false_allows": 4
+        }
+      }
+    }
+  },
+  "seed": 41037,
+  "train_size_each": 400
+}

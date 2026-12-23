@@ -1,0 +1,1 @@
+# No third-party dependencies. Python >= 3.10; tested on 3.12.16.
